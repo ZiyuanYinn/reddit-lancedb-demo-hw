@@ -1,0 +1,226 @@
+[
+  {
+    "id": "1rzvevk",
+    "title": "Can data centers protect coastal cities from rising sea levels by drinking up the ocean and permanently deleting water from existence?",
+    "subreddit": "DataCenterDebate",
+    "author": "omfalos",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rzvevk/can_data_centers_protect_coastal_cities_from/",
+    "permalink": "/r/DataCenterDebate/comments/1rzvevk/can_data_centers_protect_coastal_cities_from/",
+    "created_utc": 1774109543.0,
+    "created_iso": "2026-03-21T16:12:23+00:00",
+    "score": 0,
+    "num_comments": 1,
+    "post_text": "",
+    "selected_comments": [],
+    "combined_text": "TITLE: Can data centers protect coastal cities from rising sea levels by drinking up the ocean and permanently deleting water from existence?\n\nPOST: [No self-text; likely link/image/crosspost]"
+  },
+  {
+    "id": "1rx70nc",
+    "title": "Sustainability",
+    "subreddit": "DataCenterDebate",
+    "author": "dinglebarry66595",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rx70nc/sustainability/",
+    "permalink": "/r/DataCenterDebate/comments/1rx70nc/sustainability/",
+    "created_utc": 1773847761.0,
+    "created_iso": "2026-03-18T15:29:21+00:00",
+    "score": 1,
+    "num_comments": 1,
+    "post_text": "We cannot rely on cooling systems that react after heat has already built.\n\nAs compute density increases (especially in AI workloads), thermal behavior becomes more volatile:\n\n\\- rapid spikes\n\n\\- uneven heat distribution\n\n\\- constant high load\n\nTraditional thermal interface materials weren’t designed for this. Over time, they degrade:\n\n\\- particles clump\n\n\\- materials separate\n\n\\- performance drops\n\nSo instead of improving cooling systems alone, I explored a different approach:\n\nWhat if the interface itself handled heat proactively?\n\nI put together a concept for a multi-scale thermal interface system that combines:\n\n\\- high-speed conductive networks (graphene, CNTs, silver nanoparticles)\n\n\\- stabilizing polymer matrices to prevent long-term degradation\n\n\\- micro-encapsulated phase change materials to absorb spikes\n\nThe goal:\n\n\\- instant heat transfer\n\n\\- stabilized thermal behavior\n\n\\- consistent performance over years, not months\n\nThis isn’t about one breakthrough material—it’s about structuring known materials differently to solve the core limitations.\n\nI wrote out a full breakdown of the architecture and how each layer functions together.\n\nIf you’re working in data centers, hardware, or thermal systems, I’d genuinely like feedback or to share the full write-up.",
+    "selected_comments": [
+      {
+        "author": "dinglebarry66595",
+        "score": 1,
+        "body": "I posted this in r/engineering they pointed out part of it is made with chat GPT all I did was copy paste my notes and ask it to put it in bullet points make it presentation ready it was all clumped together it was all written with no spaces no nothing no AI words were used they were my words my notes chat gpt's bullet points charge gpt's spacing for the paragraph that's it I was up all night brainstorming this whole idea I just wanted to post it and go to sleep"
+      }
+    ],
+    "combined_text": "TITLE: Sustainability\n\nPOST: We cannot rely on cooling systems that react after heat has already built.\n\nAs compute density increases (especially in AI workloads), thermal behavior becomes more volatile:\n\n\\- rapid spikes\n\n\\- uneven heat distribution\n\n\\- constant high load\n\nTraditional thermal interface materials weren’t designed for this. Over time, they degrade:\n\n\\- particles clump\n\n\\- materials separate\n\n\\- performance drops\n\nSo instead of improving cooling systems alone, I explored a different approach:\n\nWhat if the interface itself handled heat proactively?\n\nI put together a concept for a multi-scale thermal interface system that combines:\n\n\\- high-speed conductive networks (graphene, CNTs, silver nanoparticles)\n\n\\- stabilizing polymer matrices to prevent long-term degradation\n\n\\- micro-encapsulated phase change materials to absorb spikes\n\nThe goal:\n\n\\- instant heat transfer\n\n\\- stabilized thermal behavior\n\n\\- consistent performance over years, not months\n\nThis isn’t about one breakthrough material—it’s about structuring known materials differently to solve the core limitations.\n\nI wrote out a full breakdown of the architecture and how each layer functions together.\n\nIf you’re working in data centers, hardware, or thermal systems, I’d genuinely like feedback or to share the full write-up.\n\nCOMMENTS:\nCOMMENT by dinglebarry66595 (score 1): I posted this in r/engineering they pointed out part of it is made with chat GPT all I did was copy paste my notes and ask it to put it in bullet points make it presentation ready it was all clumped together it was all written with no spaces no nothing no AI words were used they were my words my notes chat gpt's bullet points charge gpt's spacing for the paragraph that's it I was up all night brainstorming this whole idea I just wanted to post it and go to sleep"
+  },
+  {
+    "id": "1rvq8g3",
+    "title": "Where’s the line between energy development and real estate development for DCs?",
+    "subreddit": "DataCenterDebate",
+    "author": "Consistent_Today4809",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rvq8g3/wheres_the_line_between_energy_development_and/",
+    "permalink": "/r/DataCenterDebate/comments/1rvq8g3/wheres_the_line_between_energy_development_and/",
+    "created_utc": 1773704076.0,
+    "created_iso": "2026-03-16T23:34:36+00:00",
+    "score": 1,
+    "num_comments": 0,
+    "post_text": "",
+    "selected_comments": [],
+    "combined_text": "TITLE: Where’s the line between energy development and real estate development for DCs?\n\nPOST: [No self-text; likely link/image/crosspost]"
+  },
+  {
+    "id": "1rrsezn",
+    "title": "Seawater?",
+    "subreddit": "DataCenterDebate",
+    "author": "Wolvercote",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rrsezn/seawater/",
+    "permalink": "/r/DataCenterDebate/comments/1rrsezn/seawater/",
+    "created_utc": 1773326085.0,
+    "created_iso": "2026-03-12T14:34:45+00:00",
+    "score": 1,
+    "num_comments": 6,
+    "post_text": "Can sea water be used for data center cooling? If so, was isn’t this being done?",
+    "selected_comments": [
+      {
+        "author": "ThunderbirdRider",
+        "score": 2,
+        "body": "Yes it can. I think the biggest problem with data centers however is the cost of doing that versus getting subsidized electricity is the issue. Especially since companies like Blackrock own both data centers AND utility companies, so they have little to no incentive to move their data centers offshore where they could get seawater cooling.\n\nForce those companies to divest their utility holdings, and make the data centers pay for ALL the electric they use and we might see this change."
+      },
+      {
+        "author": "ThunderbirdRider",
+        "score": 1,
+        "body": "Also: [https://www.sciencedirect.com/science/article/abs/pii/S2213138821005397](https://www.sciencedirect.com/science/article/abs/pii/S2213138821005397)"
+      },
+      {
+        "author": "Previous_Platform718",
+        "score": 1,
+        "body": "You're probably asking this in the context of \"data centers use a lot of water\" which is a problem better solved by just using a closed-loop cooling system."
+      }
+    ],
+    "combined_text": "TITLE: Seawater?\n\nPOST: Can sea water be used for data center cooling? If so, was isn’t this being done?\n\nCOMMENTS:\nCOMMENT by ThunderbirdRider (score 2): Yes it can. I think the biggest problem with data centers however is the cost of doing that versus getting subsidized electricity is the issue. Especially since companies like Blackrock own both data centers AND utility companies, so they have little to no incentive to move their data centers offshore where they could get seawater cooling.\n\nForce those companies to divest their utility holdings, and make the data centers pay for ALL the electric they use and we might see this change.\n\nCOMMENT by ThunderbirdRider (score 1): Also: [https://www.sciencedirect.com/science/article/abs/pii/S2213138821005397](https://www.sciencedirect.com/science/article/abs/pii/S2213138821005397)\n\nCOMMENT by Previous_Platform718 (score 1): You're probably asking this in the context of \"data centers use a lot of water\" which is a problem better solved by just using a closed-loop cooling system."
+  },
+  {
+    "id": "1rqs99r",
+    "title": "DATA Center , qual as melhores vagas ?",
+    "subreddit": "DataCenterDebate",
+    "author": "Professional_Fan5238",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rqs99r/data_center_qual_as_melhores_vagas/",
+    "permalink": "/r/DataCenterDebate/comments/1rqs99r/data_center_qual_as_melhores_vagas/",
+    "created_utc": 1773231721.0,
+    "created_iso": "2026-03-11T12:22:01+00:00",
+    "score": 1,
+    "num_comments": 0,
+    "post_text": "I am a technician training in Electrical Engineering and I am interested in working with electrical infrastructure in data centers. What certifications or experiences are most important to enter this field? I live in Fortaleza (CE)",
+    "selected_comments": [],
+    "combined_text": "TITLE: DATA Center , qual as melhores vagas ?\n\nPOST: I am a technician training in Electrical Engineering and I am interested in working with electrical infrastructure in data centers. What certifications or experiences are most important to enter this field? I live in Fortaleza (CE)"
+  },
+  {
+    "id": "1rqewhi",
+    "title": "City imposes water restrictions on future data centre in Nanaimo",
+    "subreddit": "DataCenterDebate",
+    "author": "IF_stone",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rqewhi/city_imposes_water_restrictions_on_future_data/",
+    "permalink": "/r/DataCenterDebate/comments/1rqewhi/city_imposes_water_restrictions_on_future_data/",
+    "created_utc": 1773189282.0,
+    "created_iso": "2026-03-11T00:34:42+00:00",
+    "score": 3,
+    "num_comments": 0,
+    "post_text": "",
+    "selected_comments": [],
+    "combined_text": "TITLE: City imposes water restrictions on future data centre in Nanaimo\n\nPOST: [No self-text; likely link/image/crosspost]"
+  },
+  {
+    "id": "1rpwxti",
+    "title": "Oracle is building yesterday’s data centers with tomorrow’s debt",
+    "subreddit": "DataCenterDebate",
+    "author": "swe129",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rpwxti/oracle_is_building_yesterdays_data_centers_with/",
+    "permalink": "/r/DataCenterDebate/comments/1rpwxti/oracle_is_building_yesterdays_data_centers_with/",
+    "created_utc": 1773149333.0,
+    "created_iso": "2026-03-10T13:28:53+00:00",
+    "score": 2,
+    "num_comments": 1,
+    "post_text": "",
+    "selected_comments": [
+      {
+        "author": "AmputatorBot",
+        "score": 1,
+        "body": "It looks like OP posted an AMP link. These should load faster, but AMP is controversial because of [concerns over privacy and the Open Web](https://www.reddit.com/r/AmputatorBot/comments/ehrq3z/why_did_i_build_amputatorbot).\n\nMaybe check out **the canonical page** instead: **[https://www.cnbc.com/2026/03/09/oracle-is-building-yesterdays-data-centers-with-tomorrows-debt.html](https://www.cnbc.com/2026/03/09/oracle-is-building-yesterdays-data-centers-with-tomorrows-debt.html)**\n\n*****\n\n ^(I'm a bot | )[^(Why &amp; About)](https://www.reddit.com/r/AmputatorBot/comments/ehrq3z/why_did_i_build_amputatorbot)^( | )[^(Summon: u/AmputatorBot)](https://www.reddit.com/r/AmputatorBot/comments/cchly3/you_can_now_summon_amputatorbot/)"
+      }
+    ],
+    "combined_text": "TITLE: Oracle is building yesterday’s data centers with tomorrow’s debt\n\nPOST: [No self-text; likely link/image/crosspost]\n\nCOMMENTS:\nCOMMENT by AmputatorBot (score 1): It looks like OP posted an AMP link. These should load faster, but AMP is controversial because of [concerns over privacy and the Open Web](https://www.reddit.com/r/AmputatorBot/comments/ehrq3z/why_did_i_build_amputatorbot).\n\nMaybe check out **the canonical page** instead: **[https://www.cnbc.com/2026/03/09/oracle-is-building-yesterdays-data-centers-with-tomorrows-debt.html](https://www.cnbc.com/2026/03/09/oracle-is-building-yesterdays-data-centers-with-tomorrows-debt.html)**\n\n*****\n\n ^(I'm a bot | )[^(Why &amp; About)](https://www.reddit.com/r/AmputatorBot/comments/ehrq3z/why_did_i_build_amputatorbot)^( | )[^(Summon: u/AmputatorBot)](https://www.reddit.com/r/AmputatorBot/comments/cchly3/you_can_now_summon_amputatorbot/)"
+  },
+  {
+    "id": "1rpwiy5",
+    "title": "edge server node heated by pool…",
+    "subreddit": "DataCenterDebate",
+    "author": "RicknMorty26",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rpwiy5/edge_server_node_heated_by_pool/",
+    "permalink": "/r/DataCenterDebate/comments/1rpwiy5/edge_server_node_heated_by_pool/",
+    "created_utc": 1773148284.0,
+    "created_iso": "2026-03-10T13:11:24+00:00",
+    "score": 1,
+    "num_comments": 0,
+    "post_text": "",
+    "selected_comments": [],
+    "combined_text": "TITLE: edge server node heated by pool…\n\nPOST: [No self-text; likely link/image/crosspost]"
+  },
+  {
+    "id": "1rle69u",
+    "title": "Research project about AI data centers",
+    "subreddit": "DataCenterDebate",
+    "author": "Kooky_Text8299",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rle69u/research_project_about_ai_data_centers/",
+    "permalink": "/r/DataCenterDebate/comments/1rle69u/research_project_about_ai_data_centers/",
+    "created_utc": 1772706544.0,
+    "created_iso": "2026-03-05T10:29:04+00:00",
+    "score": 3,
+    "num_comments": 4,
+    "post_text": "Hi! Im doing a research project for Stockholm University about the environmental impact of AI data centers and I am curious to know lived experiences related to AI data centers",
+    "selected_comments": [
+      {
+        "author": "PutInternational6238",
+        "score": 1,
+        "body": "Hello, while I do not have any current experience, my local city is looking to develop one. Would love to see any research I could borrow about this topic if you have any resources it would be greatly appreciated in our efforts!"
+      },
+      {
+        "author": "Kooky_Text8299",
+        "score": 1,
+        "body": "Hello! How interesting. Im curious to know which city you refer to? And do you position yourself positively or negatively towards the development of this data center? \n\nI am currently working on this research project so I will share insights with you:)"
+      },
+      {
+        "author": "PutInternational6238",
+        "score": 1,
+        "body": "Negatively, I’ve heard of its effects on local water sources, the unregulated development of AI in total I am also against. The City is in South Bend IN. Plans don’t seem super final yet but I’m looking to organize and get ahead of it"
+      }
+    ],
+    "combined_text": "TITLE: Research project about AI data centers\n\nPOST: Hi! Im doing a research project for Stockholm University about the environmental impact of AI data centers and I am curious to know lived experiences related to AI data centers\n\nCOMMENTS:\nCOMMENT by PutInternational6238 (score 1): Hello, while I do not have any current experience, my local city is looking to develop one. Would love to see any research I could borrow about this topic if you have any resources it would be greatly appreciated in our efforts!\n\nCOMMENT by Kooky_Text8299 (score 1): Hello! How interesting. Im curious to know which city you refer to? And do you position yourself positively or negatively towards the development of this data center? \n\nI am currently working on this research project so I will share insights with you:)\n\nCOMMENT by PutInternational6238 (score 1): Negatively, I’ve heard of its effects on local water sources, the unregulated development of AI in total I am also against. The City is in South Bend IN. Plans don’t seem super final yet but I’m looking to organize and get ahead of it"
+  },
+  {
+    "id": "1rkwacp",
+    "title": "Question for ai data center guys",
+    "subreddit": "DataCenterDebate",
+    "author": "Shot_Callawannaba",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rkwacp/question_for_ai_data_center_guys/",
+    "permalink": "/r/DataCenterDebate/comments/1rkwacp/question_for_ai_data_center_guys/",
+    "created_utc": 1772655467.0,
+    "created_iso": "2026-03-04T20:17:47+00:00",
+    "score": 1,
+    "num_comments": 0,
+    "post_text": "",
+    "selected_comments": [],
+    "combined_text": "TITLE: Question for ai data center guys\n\nPOST: [No self-text; likely link/image/crosspost]"
+  },
+  {
+    "id": "1rhwdsd",
+    "title": "Stop data centers in West Virginia",
+    "subreddit": "DataCenterDebate",
+    "author": "aubshill",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rhwdsd/stop_data_centers_in_west_virginia/",
+    "permalink": "/r/DataCenterDebate/comments/1rhwdsd/stop_data_centers_in_west_virginia/",
+    "created_utc": 1772369052.0,
+    "created_iso": "2026-03-01T12:44:12+00:00",
+    "score": 6,
+    "num_comments": 1,
+    "post_text": "Big Tech companies are moving into West Virginia to build massive data centers—and our state law is letting them bypass local control and drain our water. A $4 billion facility just got announced for Berkeley County, and another gas turbine-powered data center is already proposed in Tucker County.\n\nHere's what's at stake: West Virginia already has the highest rate of drinking water violations in the U.S. These data centers can consume up to 5 million gallons of water \\*per day\\*. They dump warm water that destroys cold-water fisheries, pump out nitrogen dioxide and diesel pollution, and meanwhile House Bill 2014 lets them skip local zoning rules and strip counties of millions in property tax revenue. Schools and communities lose funding while corporations profit.\n\nWe started a petition asking our state legislators and Governor to eliminate HB 2014 and stop these data centers before they drain our resources, poison our air, and take away our say in what happens to our own communities. If you live in WV or care about what's happening here, this is worth a look. Anyone else frustrated that corporations get to make these decisions for us? If this matters to you too, consider signing and sharing.",
+    "selected_comments": [],
+    "combined_text": "TITLE: Stop data centers in West Virginia\n\nPOST: Big Tech companies are moving into West Virginia to build massive data centers—and our state law is letting them bypass local control and drain our water. A $4 billion facility just got announced for Berkeley County, and another gas turbine-powered data center is already proposed in Tucker County.\n\nHere's what's at stake: West Virginia already has the highest rate of drinking water violations in the U.S. These data centers can consume up to 5 million gallons of water \\*per day\\*. They dump warm water that destroys cold-water fisheries, pump out nitrogen dioxide and diesel pollution, and meanwhile House Bill 2014 lets them skip local zoning rules and strip counties of millions in property tax revenue. Schools and communities lose funding while corporations profit.\n\nWe started a petition asking our state legislators and Governor to eliminate HB 2014 and stop these data centers before they drain our resources, poison our air, and take away our say in what happens to our own communities. If you live in WV or care about what's happening here, this is worth a look. Anyone else frustrated that corporations get to make these decisions for us? If this matters to you too, consider signing and sharing."
+  },
+  {
+    "id": "1rflej4",
+    "title": "Are we subsidizing AI through our electric bills?",
+    "subreddit": "DataCenterDebate",
+    "author": "energysage-official",
+    "url": "https://www.reddit.com/r/DataCenterDebate/comments/1rflej4/are_we_subsidizing_ai_through_our_electric_bills/",
+    "permalink": "/r/DataCenterDebate/comments/1rflej4/are_we_subsidizing_ai_through_our_electric_bills/",
+    "created_utc": 1772137713.0,
+    "created_iso": "2026-02-26T20:28:33+00:00",
+    "score": 2,
+    "num_comments": 0,
+    "post_text": "",
+    "selected_comments": [],
+    "combined_text": "TITLE: Are we subsidizing AI through our electric bills?\n\nPOST: [No self-text; likely link/image/crosspost]"
+  }
+]
